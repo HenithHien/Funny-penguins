@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Player2
+  - Player1
+  - MainObject
+  - Obstacle
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Ground
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 689268277
+    locked: 0
+  - name: Cave
+    uniqueID: 3096872941
+    locked: 0
+  - name: Ground
+    uniqueID: 2608924897
+    locked: 0
+  - name: Gate
+    uniqueID: 472639379
+    locked: 0
+  - name: ItemsFirst
+    uniqueID: 3761072177
+    locked: 0
+  - name: Player
+    uniqueID: 604845285
+    locked: 0
+  - name: Items
+    uniqueID: 2264680529
+    locked: 0
+  - name: UI
+    uniqueID: 1634157397
+    locked: 0
+  m_RenderingLayers:
+  - Default

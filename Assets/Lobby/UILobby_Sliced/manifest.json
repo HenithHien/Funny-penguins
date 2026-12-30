@@ -1,0 +1,450 @@
+[
+  {
+    "file": "UILobby_01.png",
+    "source_bbox": [
+      61,
+      48,
+      794,
+      349
+    ],
+    "size": [
+      741,
+      309
+    ],
+    "alpha_pixels": 197063
+  },
+  {
+    "file": "UILobby_02.png",
+    "source_bbox": [
+      1378,
+      54,
+      1979,
+      327
+    ],
+    "size": [
+      609,
+      281
+    ],
+    "alpha_pixels": 145432
+  },
+  {
+    "file": "UILobby_03.png",
+    "source_bbox": [
+      874,
+      69,
+      1283,
+      205
+    ],
+    "size": [
+      417,
+      144
+    ],
+    "alpha_pixels": 45923
+  },
+  {
+    "file": "UILobby_04.png",
+    "source_bbox": [
+      903,
+      223,
+      1234,
+      353
+    ],
+    "size": [
+      339,
+      138
+    ],
+    "alpha_pixels": 36308
+  },
+  {
+    "file": "UILobby_05.png",
+    "source_bbox": [
+      1619,
+      382,
+      1992,
+      614
+    ],
+    "size": [
+      381,
+      240
+    ],
+    "alpha_pixels": 69739
+  },
+  {
+    "file": "UILobby_06.png",
+    "source_bbox": [
+      864,
+      385,
+      1606,
+      642
+    ],
+    "size": [
+      750,
+      265
+    ],
+    "alpha_pixels": 165293
+  },
+  {
+    "file": "UILobby_07.png",
+    "source_bbox": [
+      61,
+      388,
+      794,
+      688
+    ],
+    "size": [
+      741,
+      308
+    ],
+    "alpha_pixels": 196994
+  },
+  {
+    "file": "UILobby_08.png",
+    "source_bbox": [
+      46,
+      745,
+      600,
+      1055
+    ],
+    "size": [
+      562,
+      318
+    ],
+    "alpha_pixels": 151132
+  },
+  {
+    "file": "UILobby_09.png",
+    "source_bbox": [
+      1837,
+      769,
+      1994,
+      920
+    ],
+    "size": [
+      165,
+      159
+    ],
+    "alpha_pixels": 9632
+  },
+  {
+    "file": "UILobby_10.png",
+    "source_bbox": [
+      678,
+      777,
+      842,
+      941
+    ],
+    "size": [
+      172,
+      172
+    ],
+    "alpha_pixels": 19307
+  },
+  {
+    "file": "UILobby_11.png",
+    "source_bbox": [
+      1730,
+      777,
+      1819,
+      883
+    ],
+    "size": [
+      97,
+      114
+    ],
+    "alpha_pixels": 3909
+  },
+  {
+    "file": "UILobby_12.png",
+    "source_bbox": [
+      1652,
+      779,
+      1717,
+      839
+    ],
+    "size": [
+      73,
+      68
+    ],
+    "alpha_pixels": 989
+  },
+  {
+    "file": "UILobby_13.png",
+    "source_bbox": [
+      1413,
+      783,
+      1505,
+      885
+    ],
+    "size": [
+      100,
+      110
+    ],
+    "alpha_pixels": 5310
+  },
+  {
+    "file": "UILobby_14.png",
+    "source_bbox": [
+      857,
+      784,
+      1008,
+      935
+    ],
+    "size": [
+      159,
+      159
+    ],
+    "alpha_pixels": 16276
+  },
+  {
+    "file": "UILobby_15.png",
+    "source_bbox": [
+      1525,
+      785,
+      1611,
+      882
+    ],
+    "size": [
+      94,
+      105
+    ],
+    "alpha_pixels": 4162
+  },
+  {
+    "file": "UILobby_16.png",
+    "source_bbox": [
+      1198,
+      799,
+      1289,
+      922
+    ],
+    "size": [
+      99,
+      131
+    ],
+    "alpha_pixels": 6904
+  },
+  {
+    "file": "UILobby_17.png",
+    "source_bbox": [
+      1029,
+      807,
+      1153,
+      913
+    ],
+    "size": [
+      132,
+      114
+    ],
+    "alpha_pixels": 6659
+  },
+  {
+    "file": "UILobby_18.png",
+    "source_bbox": [
+      1640,
+      817,
+      1671,
+      849
+    ],
+    "size": [
+      39,
+      40
+    ],
+    "alpha_pixels": 369
+  },
+  {
+    "file": "UILobby_19.png",
+    "source_bbox": [
+      1657,
+      833,
+      1698,
+      879
+    ],
+    "size": [
+      49,
+      54
+    ],
+    "alpha_pixels": 735
+  },
+  {
+    "file": "UILobby_20.png",
+    "source_bbox": [
+      1518,
+      889,
+      1618,
+      1003
+    ],
+    "size": [
+      108,
+      122
+    ],
+    "alpha_pixels": 5961
+  },
+  {
+    "file": "UILobby_21.png",
+    "source_bbox": [
+      1750,
+      897,
+      1861,
+      994
+    ],
+    "size": [
+      119,
+      105
+    ],
+    "alpha_pixels": 3851
+  },
+  {
+    "file": "UILobby_22.png",
+    "source_bbox": [
+      1419,
+      901,
+      1499,
+      992
+    ],
+    "size": [
+      88,
+      99
+    ],
+    "alpha_pixels": 3582
+  },
+  {
+    "file": "UILobby_23.png",
+    "source_bbox": [
+      1637,
+      904,
+      1736,
+      990
+    ],
+    "size": [
+      107,
+      94
+    ],
+    "alpha_pixels": 4449
+  },
+  {
+    "file": "UILobby_24.png",
+    "source_bbox": [
+      1839,
+      943,
+      2005,
+      1101
+    ],
+    "size": [
+      174,
+      166
+    ],
+    "alpha_pixels": 11300
+  },
+  {
+    "file": "UILobby_25.png",
+    "source_bbox": [
+      881,
+      953,
+      985,
+      1083
+    ],
+    "size": [
+      112,
+      138
+    ],
+    "alpha_pixels": 8014
+  },
+  {
+    "file": "UILobby_26.png",
+    "source_bbox": [
+      1029,
+      955,
+      1153,
+      1079
+    ],
+    "size": [
+      132,
+      132
+    ],
+    "alpha_pixels": 8470
+  },
+  {
+    "file": "UILobby_27.png",
+    "source_bbox": [
+      1188,
+      955,
+      1299,
+      1077
+    ],
+    "size": [
+      119,
+      130
+    ],
+    "alpha_pixels": 7966
+  },
+  {
+    "file": "UILobby_28.png",
+    "source_bbox": [
+      695,
+      957,
+      826,
+      1087
+    ],
+    "size": [
+      139,
+      138
+    ],
+    "alpha_pixels": 11851
+  },
+  {
+    "file": "UILobby_29.png",
+    "source_bbox": [
+      1742,
+      1002,
+      1841,
+      1092
+    ],
+    "size": [
+      107,
+      98
+    ],
+    "alpha_pixels": 3357
+  },
+  {
+    "file": "UILobby_30.png",
+    "source_bbox": [
+      1644,
+      1006,
+      1737,
+      1092
+    ],
+    "size": [
+      101,
+      94
+    ],
+    "alpha_pixels": 3554
+  },
+  {
+    "file": "UILobby_31.png",
+    "source_bbox": [
+      1449,
+      1013,
+      1502,
+      1089
+    ],
+    "size": [
+      61,
+      84
+    ],
+    "alpha_pixels": 1956
+  },
+  {
+    "file": "UILobby_32.png",
+    "source_bbox": [
+      1526,
+      1014,
+      1598,
+      1087
+    ],
+    "size": [
+      80,
+      81
+    ],
+    "alpha_pixels": 2539
+  }
+]
